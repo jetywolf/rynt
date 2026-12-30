@@ -1,0 +1,8 @@
+/target/
+/packages/
+/native/
+/examples/native/build/
+/examples/web/rynt/
+/examples/web/*.js
+/examples/web/node_modules/
+.DS_Store

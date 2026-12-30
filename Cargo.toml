@@ -1,0 +1,27 @@
+[package]
+name = "rynt-sdk"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+description = "Safe native Rust adapter for the separately distributed RYNT v1 binary"
+license-file = "LICENSE"
+publish = false
+build = "rust/build.rs"
+links = "rynt_v1"
+include = ["/rust/**", "/examples/*.rs", "/examples/meter.rynt", "/LICENSE", "/LICENSE-MIT", "/README.md", "/notices/**"]
+
+[lib]
+name = "rynt"
+path = "rust/lib.rs"
+
+[features]
+default = []
+dev = []
+
+[[example]]
+name = "editor"
+required-features = ["dev"]
+
+[[example]]
+name = "exchange"
+required-features = ["dev"]

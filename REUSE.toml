@@ -1,0 +1,22 @@
+# RYNT SDK 0.1.0 host files. See LICENSE for the release record.
+# Only the named files are covered. No rule recurses into installed SDKs,
+# dependencies, binaries, legal texts or third-party notices.
+version = 1
+
+[[annotations]]
+path = [
+  "Cargo.toml", "Cargo.lock",
+  "rust/abi.rs", "rust/build.rs", "rust/dev.rs", "rust/lib.rs", "rust/wire.rs",
+  "include/rynt.h", "include/rynt_wire.h", "include/rynt_dev.h", "include/rynt_diagnostics.h",
+  "types/runtime.d.ts", "types/dev.d.ts", "types/diagnostics.d.ts",
+  "scripts/install.py",
+  "README.md", "docs/integration.zh.md", "docs/verification.zh.md",
+  "examples/runtime.rs", "examples/editor.rs", "examples/exchange.rs", "examples/meter.rynt",
+  "examples/native/CMakeLists.txt", "examples/native/main.c", "examples/native/main.cpp",
+  "examples/native/model.h", "examples/native/runtime.c",
+  "examples/web/flow.ts", "examples/web/index.html", "examples/web/main.ts",
+  "examples/web/node.mjs", "examples/web/package.json", "examples/web/tsconfig.json",
+  "examples/web/worker.ts",
+]
+SPDX-FileCopyrightText = "The RYNT SDK authors and contributors"
+SPDX-License-Identifier = "MIT"
