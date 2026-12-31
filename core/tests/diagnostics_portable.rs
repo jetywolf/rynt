@@ -1,8 +1,8 @@
 #![cfg(feature = "dev")]
 //! Run the same expression paths and candidate policy on native and wasm32.
-#[path = "../examples/diagnostics/src/action.rs"]
+#[path = "support/action.rs"]
 mod action;
-#[path = "../examples/diagnostics/src/model.rs"]
+#[path = "support/model.rs"]
 mod model;
 
 use model::{build, event, model};

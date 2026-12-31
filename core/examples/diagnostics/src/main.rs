@@ -1,4 +1,6 @@
+#[path = "../../../tests/support/action.rs"]
 mod action;
+#[path = "../../../tests/support/model.rs"]
 mod model;
 use model::{build, event, model};
 use rynt::dev::diagnostics::{check_coverage, FactKind, Inspector, TraceLimits};

@@ -1,7 +1,7 @@
 //! Same host code and artifacts on native Rust and wasm32 (tools/check-wasm.sh).
 use rynt::{Code, Event, Fields, Instance, Limits, Program, Signal, Step, Value, END};
 
-const METER: &[u8] = include_bytes!("../examples/standalone/meter.rynt");
+const METER: &[u8] = include_bytes!("fixtures/meter.rynt");
 const PENDING: &[u8] = include_bytes!("fixtures/pending.snapshot");
 const COMMITTED: &[u8] = include_bytes!("fixtures/committed.snapshot");
 const LIMITS: Limits = Limits {
@@ -74,7 +74,6 @@ fn native_roundtrip() {
     fn movable<T: Send>() {}
     shared::<Program>();
     movable::<Instance>();
-    assert_eq!(METER, include_bytes!("fixtures/meter.rynt"));
     assert_eq!(replay(), 5567);
 }
 

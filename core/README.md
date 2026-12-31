@@ -8,6 +8,12 @@ The runtime is the default feature; enable `dev` for definition authoring
 and verification. Rust source is shared by C, C++ and Web/Wasm adapters;
 it has no third-party Rust crate dependencies.
 
+## Source distribution
+
+The Rust package version 0.2.0 is the full source-based kernel. Earlier
+RYNT 0.1.0 on crates.io was a native binary adapter; the v1 ABI and SDK
+0.1.0 binary distributions remain unchanged.
+
 ## Build and test
 
 From this directory, using Rust 1.81+ and Python 3:

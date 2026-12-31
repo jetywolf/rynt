@@ -1,16 +1,20 @@
 [package]
 name = "rynt"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 rust-version = "1.81"
 description = "Embeddable deterministic runtime for versioned dynamic systems"
 license = "MIT"
-publish = false
 repository = "https://github.com/jetywolf/rynt"
+homepage = "https://rynt.dev"
+documentation = "https://docs.rs/rynt"
+keywords = ["deterministic", "simulation", "rules", "runtime", "game"]
+categories = ["game-development", "simulation"]
 include = [
     "/src/**", "/Cargo.toml", "/README.md", "/LICENSE",
-    "/tests/fixtures/meter.rynt",
-    "/tests/fixtures/pending.snapshot", "/tests/fixtures/editor.document",
+    "/tests/*.rs", "/tests/support/*.rs", "/tests/fixtures/meter.rynt",
+    "/tests/fixtures/pending.snapshot", "/tests/fixtures/committed.snapshot",
+    "/tests/fixtures/editor.document",
 ]
 
 [lib]

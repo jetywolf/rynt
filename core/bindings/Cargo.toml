@@ -1,17 +1,20 @@
 [package]
 name = "rynt-ffi"
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 rust-version = "1.81"
 license = "MIT"
-publish = false
+description = "C ABI and WebAssembly bindings for the RYNT deterministic kernel"
+repository = "https://github.com/jetywolf/rynt"
+homepage = "https://rynt.dev"
+include = ["/src/**", "/build.rs", "/Cargo.toml", "/LICENSE", "/README.md"]
 
 [lib]
 name = "rynt_v1"
 crate-type = ["cdylib", "staticlib"]
 
 [dependencies]
-rynt = { path = "..", features = ["bindings"] }
+rynt = { path = "..", version = "0.2.0", features = ["bindings"] }
 
 [features]
 default = []

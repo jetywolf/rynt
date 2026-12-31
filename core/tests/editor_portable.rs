@@ -105,7 +105,7 @@ fn meter() {
     let c = doc.commit(&doc.read().unwrap().revision, &d).unwrap();
     assert_eq!(
         doc.build(&c.revision.unwrap()).unwrap(),
-        include_bytes!("../examples/standalone/meter.rynt")
+        include_bytes!("fixtures/meter.rynt")
     );
 }
 
