@@ -1,0 +1,12 @@
+[package]
+name = "rynt-continuation"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[features]
+default = []
+dev = ["rynt/dev"]
+
+[dependencies]
+rynt = { path = "../.." }

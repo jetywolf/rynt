@@ -1,4 +1,4 @@
-# RYNT SDK 0.1.0 host files. See LICENSE for the release record.
+# RYNT SDK 0.1.0 host files and open source kernel. See LICENSE.
 # Only the named files are covered. No rule recurses into installed SDKs,
 # dependencies, binaries, legal texts or third-party notices.
 version = 1
@@ -10,7 +10,7 @@ path = [
   "include/rynt.h", "include/rynt_wire.h", "include/rynt_dev.h", "include/rynt_diagnostics.h",
   "types/runtime.d.ts", "types/dev.d.ts", "types/diagnostics.d.ts",
   "scripts/install.py",
-  "README.md", "docs/integration.zh.md", "docs/verification.zh.md",
+  "README.md", "README.zh.md", "CONTRIBUTING.md", ".github/workflows/ci.yml", "docs/integration.zh.md", "docs/verification.zh.md",
   "examples/runtime.rs", "examples/editor.rs", "examples/exchange.rs", "examples/meter.rynt",
   "examples/native/CMakeLists.txt", "examples/native/main.c", "examples/native/main.cpp",
   "examples/native/model.h", "examples/native/runtime.c",
@@ -19,4 +19,13 @@ path = [
   "examples/web/worker.ts",
 ]
 SPDX-FileCopyrightText = "The RYNT SDK authors and contributors"
+SPDX-License-Identifier = "MIT"
+
+[[annotations]]
+path = [
+  "core/Cargo.toml", "core/Cargo.lock", "core/README.md",
+  "core/src/**", "core/bindings/**", "core/tests/**",
+  "core/examples/**", "core/tools/**", "core/sdk/v1/**"
+]
+SPDX-FileCopyrightText = "RYNT Kernel rights holders and RYNT SDK authors and contributors"
 SPDX-License-Identifier = "MIT"

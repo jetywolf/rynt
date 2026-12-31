@@ -1,0 +1,7 @@
+# v1 exchange fixtures are byte contracts on every checkout, including Windows.
+*.rynt binary
+*.snapshot binary
+*.document binary
+tests/fixtures/m15/journal.tsv text eol=lf
+tests/fixtures/m15-c/* binary
+sdk/v1/releases/*/SHA256SUMS text eol=lf

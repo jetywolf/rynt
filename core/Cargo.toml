@@ -1,0 +1,26 @@
+[package]
+name = "rynt"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.81"
+description = "Embeddable deterministic runtime for versioned dynamic systems"
+license = "MIT"
+publish = false
+repository = "https://github.com/jetywolf/rynt"
+include = [
+    "/src/**", "/Cargo.toml", "/README.md", "/LICENSE",
+    "/tests/fixtures/meter.rynt",
+    "/tests/fixtures/pending.snapshot", "/tests/fixtures/editor.document",
+]
+
+[lib]
+path = "src/lib.rs"
+
+[profile.release]
+overflow-checks = true
+
+[features]
+default = []
+dev = []
+# Internal wire adapter shared by the native and Wasm targets.
+bindings = []

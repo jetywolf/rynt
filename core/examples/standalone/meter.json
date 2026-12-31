@@ -1,0 +1,19 @@
+{
+  "params": {},
+  "inputs": { "sample": { "type": "i64", "phase": 0, "priority": 0 } },
+  "timers": {},
+  "cells": { "sum": { "initial": ["const", "i64", 0], "write": "accumulate" } },
+  "rules": {
+    "accumulate": {
+      "on": ["sample"], "fuel": 10000,
+      "value": ["fold", ["events", ["sample"]], ["old", "sum"],
+        ["add", ["acc"], ["field", ["item"], "value"]]]
+    }
+  },
+  "views": {
+    "meter": {
+      "state": { "total": "sum" },
+      "events": [{ "name": "updated", "from": "accumulate" }]
+    }
+  }
+}
