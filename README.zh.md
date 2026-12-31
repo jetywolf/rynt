@@ -10,6 +10,24 @@ RYNT 是可嵌入的确定性动态系统内核。宿主定义输入、规则、
 | 实现编辑器、构建程序和定位故障 | `dev`，已含运行能力 | [Rust](examples/editor.rs) · [C](examples/native/main.c) · [C++](examples/native/main.cpp) · [TypeScript](examples/web/flow.ts) |
 | 用 Rust 复核 C 或 TypeScript 的产物 | `dev` | [跨语言读回](examples/exchange.rs) |
 
+## 包管理器安装
+
+在已有项目中按需选择运行版或开发版。
+
+```sh
+# Rust runtime
+cargo add rynt@0.2.0
+# Rust development (includes runtime)
+cargo add rynt@0.2.0 --features dev
+
+# JavaScript / Wasm: choose either full SDK or runtime only
+npm install @jetywolf/rynt@0.1.0
+# or
+npm install rynt-runtime@0.1.0
+```
+
+Rust 0.2.0 直接编译完整内核源码；npm 包采用 SDK 0.1.0 / ABI v1。[安装指南](https://docs.rynt.dev/install/#package-managers)。
+
 ## 许可与分发
 
 RYNT 内核、开发版核验器与 SDK 均使用 [MIT 许可证](LICENSE)，支持商业嵌入、修改与再分发。第三方组件保留原有许可及声明，见 [notices/README.md](notices/README.md)。

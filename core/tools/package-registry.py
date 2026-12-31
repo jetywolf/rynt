@@ -11,10 +11,10 @@ parser.add_argument("archives", type=Path, help="MIT release directory containin
 parser.add_argument("out", type=Path)
 args = parser.parse_args()
 sums = {line.split()[1]: line.split()[0] for line in (args.archives / "SHA256SUMS").read_text().splitlines() if line.strip()}
-for profile, name in (("dev", "rynt"), ("runtime", "rynt-runtime")):
+for profile, name in (("dev", "@jetywolf/rynt"), ("runtime", "rynt-runtime")):
     archive = args.archives / f"rynt-0.1.0-web-{profile}.zip"
     assert hashlib.sha256(archive.read_bytes()).hexdigest() == sums[archive.name], archive
-    target = args.out / name
+    target = args.out / name.replace("@", "").replace("/", "-")
     target.mkdir(parents=True, exist_ok=False)
     with ZipFile(archive) as z:
         for entry in z.namelist():
@@ -47,8 +47,8 @@ if (!ready.ok) throw new Error(ready.error.code)
 ```
 
 Browser applications should serve the exported Wasm asset and pass its bytes
-to `init`. The full `rynt` package also exports `rynt/dev` and
-`rynt/diagnostics`; `rynt-runtime` omits development functionality.
+to `init`. The full `@jetywolf/rynt` package also exports `@jetywolf/rynt/dev` and
+`@jetywolf/rynt/diagnostics`; `rynt-runtime` omits development functionality.
 
 [Developer documentation](https://docs.rynt.dev/) ·
 [Source](https://github.com/jetywolf/rynt) ·

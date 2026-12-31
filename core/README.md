@@ -10,6 +10,14 @@ it has no third-party Rust crate dependencies.
 
 ## Source distribution
 
+```sh
+cargo add rynt@0.2.0
+cargo add rynt@0.2.0 --features dev
+```
+
+For JavaScript/Wasm install `@jetywolf/rynt@0.1.0` (full SDK) or
+`rynt-runtime@0.1.0` (runtime only) using npm. See the [package manager installation guide](https://docs.rynt.dev/install/#package-managers).
+
 The Rust package version 0.2.0 is the full source-based kernel. Earlier
 RYNT 0.1.0 on crates.io was a native binary adapter; the v1 ABI and SDK
 0.1.0 binary distributions remain unchanged.

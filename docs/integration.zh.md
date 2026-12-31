@@ -10,6 +10,8 @@
 
 ### Rust
 
+推荐直接使用源码包：`cargo add rynt@0.2.0`，编辑与诊断使用 `cargo add rynt@0.2.0 --features dev`。见[源码安装指南](https://docs.rynt.dev/install/#package-managers)。以下是离线预编译库适配层说明。
+
 Cargo 的库名是 `rynt`，包名是 `rynt-sdk`。原生适配层公开类型和句柄所有权，采用 C ABI 的字段结构。它有自己的接口，依赖其他 Rust API 的代码需要按下表接入。
 
 | 操作 | 入口 | 输入与输出 |

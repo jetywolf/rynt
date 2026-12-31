@@ -9,7 +9,25 @@ Define rules, advance logical time, observe authorized results, save state,
 fork from snapshots, replay diagnostics, and safely verify revisions.
 No model or network service is required at runtime.
 
-[Website](https://rynt.dev/) · [Developer documentation](https://docs.rynt.dev/) · [Download SDK](https://docs.rynt.dev/install/#release) · [MIT release](https://github.com/jetywolf/rynt/releases/tag/v0.1.0-mit)
+[Website](https://rynt.dev/) · [Developer documentation](https://docs.rynt.dev/) · [Install SDK](https://docs.rynt.dev/install/#package-managers) · [MIT release](https://github.com/jetywolf/rynt/releases/tag/v0.1.0-mit)
+
+## Install
+
+Install in an existing project. Choose runtime or development as needed.
+
+```sh
+# Rust runtime
+cargo add rynt@0.2.0
+# Rust development (includes runtime)
+cargo add rynt@0.2.0 --features dev
+
+# JavaScript / Wasm: choose either full SDK or runtime only
+npm install @jetywolf/rynt@0.1.0
+# or
+npm install rynt-runtime@0.1.0
+```
+
+The Rust crate 0.2.0 builds the complete kernel from source. The npm packages use SDK 0.1.0 / ABI v1. [Installation guide](https://docs.rynt.dev/install/#package-managers).
 
 ## Build from source
 
